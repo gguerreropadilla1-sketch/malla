@@ -756,7 +756,7 @@ const malla = {
                 "pausaActiva": "15:50"
             },
             "martes": {
-                "ingreso": "07:30",
+                "ingreso": "07:00",
                 "salida": "17:00",
                 "break1": "10:00",
                 "break2": "15:10",
@@ -764,7 +764,7 @@ const malla = {
                 "pausaActiva": "15:50"
             },
             "miercoles": {
-                "ingreso": "07:30",
+                "ingreso": "07:00",
                 "salida": "17:00",
                 "break1": "10:00",
                 "break2": "15:10",
