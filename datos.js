@@ -1,21 +1,21 @@
 const malla = {
-    "periodo": "30 al 05 de diciembre de 2026",
+    "periodo": "07 al 12 de diciembre de 2026",
     "agentes": [
         {
-            "nombre": "Ruth Esperanza Huertas",
+            "nombre": "Eugenia Roxana Castro",
             "identificacion": "",
             "canal": "Inbound",
             "lunes": {
                 "ingreso": "07:00",
-                "salida": "16:00",
+                "salida": "15:30",
                 "break1": "09:00",
                 "break2": "13:30",
                 "almuerzo": "11:30",
                 "pausaActiva": "14:35"
             },
             "martes": {
-                "ingreso": "07:00",
-                "salida": "16:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "09:00",
                 "break2": "13:30",
                 "almuerzo": "11:30",
@@ -55,20 +55,20 @@ const malla = {
             }
         },
         {
-            "nombre": "Frank Giovanny Vargas Calderon",
+            "nombre": "Wendy Julieth Caliz Ardilla",
             "identificacion": "",
             "canal": "Canal virtual",
             "lunes": {
                 "ingreso": "07:00",
-                "salida": "16:00",
+                "salida": "15:30",
                 "break1": "09:00",
                 "break2": "13:30",
                 "almuerzo": "11:30",
                 "pausaActiva": "14:35"
             },
             "martes": {
-                "ingreso": "07:00",
-                "salida": "16:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "09:00",
                 "break2": "13:30",
                 "almuerzo": "11:30",
@@ -108,20 +108,20 @@ const malla = {
             }
         },
         {
-            "nombre": "Daniela Alejandra Barrios Barajas",
+            "nombre": "Alba Yaned  Silva Solorzano",
             "identificacion": "",
             "canal": "Inbound",
             "lunes": {
                 "ingreso": "07:00",
-                "salida": "16:00",
+                "salida": "15:30",
                 "break1": "09:00",
                 "break2": "13:30",
                 "almuerzo": "11:30",
                 "pausaActiva": "14:35"
             },
             "martes": {
-                "ingreso": "07:00",
-                "salida": "16:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "09:00",
                 "break2": "13:30",
                 "almuerzo": "11:30",
@@ -161,101 +161,48 @@ const malla = {
             }
         },
         {
-            "nombre": "Angie Mariana Rodriguez",
-            "identificacion": "",
-            "canal": "Canal virtual",
-            "lunes": {
-                "ingreso": "07:00",
-                "salida": "16:00",
-                "break1": "09:00",
-                "break2": "13:30",
-                "almuerzo": "11:30",
-                "pausaActiva": "14:35"
-            },
-            "martes": {
-                "ingreso": "07:00",
-                "salida": "16:00",
-                "break1": "09:00",
-                "break2": "13:30",
-                "almuerzo": "11:30",
-                "pausaActiva": "14:35"
-            },
-            "miercoles": {
-                "ingreso": "07:00",
-                "salida": "15:00",
-                "break1": "09:00",
-                "break2": "13:30",
-                "almuerzo": "11:30",
-                "pausaActiva": "14:35"
-            },
-            "jueves": {
-                "ingreso": "07:00",
-                "salida": "15:00",
-                "break1": "09:00",
-                "break2": "13:30",
-                "almuerzo": "11:30",
-                "pausaActiva": "14:35"
-            },
-            "viernes": {
-                "ingreso": "07:00",
-                "salida": "15:00",
-                "break1": "09:00",
-                "break2": "13:30",
-                "almuerzo": "11:30",
-                "pausaActiva": "14:35"
-            },
-            "sabado": {
-                "ingreso": "08:00",
-                "salida": "13:00",
-                "break1": "",
-                "break2": "",
-                "almuerzo": "",
-                "pausaActiva": ""
-            }
-        },
-        {
-            "nombre": "Wilmer Andrés Sarria Bonilla",
+            "nombre": "Yurley Liceth Rodriguez Rozo",
             "identificacion": "",
             "canal": "Inbound",
             "lunes": {
-                "ingreso": "08:00",
-                "salida": "17:00",
-                "break1": "10:00",
-                "break2": "15:10",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "ingreso": "07:00",
+                "salida": "15:30",
+                "break1": "09:00",
+                "break2": "13:30",
+                "almuerzo": "11:30",
+                "pausaActiva": "14:35"
             },
             "martes": {
-                "ingreso": "08:00",
-                "salida": "17:00",
-                "break1": "10:00",
-                "break2": "15:10",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "ingreso": "Festivo",
+                "salida": "",
+                "break1": "09:00",
+                "break2": "13:30",
+                "almuerzo": "11:30",
+                "pausaActiva": "14:35"
             },
             "miercoles": {
-                "ingreso": "08:00",
-                "salida": "17:00",
-                "break1": "10:00",
-                "break2": "15:10",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "ingreso": "07:00",
+                "salida": "15:00",
+                "break1": "09:00",
+                "break2": "13:30",
+                "almuerzo": "11:30",
+                "pausaActiva": "14:35"
             },
             "jueves": {
                 "ingreso": "07:00",
-                "salida": "17:00",
-                "break1": "10:00",
-                "break2": "15:10",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "salida": "15:00",
+                "break1": "09:00",
+                "break2": "13:30",
+                "almuerzo": "11:30",
+                "pausaActiva": "14:35"
             },
             "viernes": {
                 "ingreso": "07:00",
-                "salida": "17:00",
-                "break1": "10:00",
-                "break2": "15:10",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "salida": "15:00",
+                "break1": "09:00",
+                "break2": "13:30",
+                "almuerzo": "11:30",
+                "pausaActiva": "14:35"
             },
             "sabado": {
                 "ingreso": "08:00",
@@ -272,6 +219,59 @@ const malla = {
             "canal": "Inbound",
             "lunes": {
                 "ingreso": "08:00",
+                "salida": "16:30",
+                "break1": "10:00",
+                "break2": "15:10",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "martes": {
+                "ingreso": "Festivo",
+                "salida": "",
+                "break1": "10:00",
+                "break2": "15:10",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "miercoles": {
+                "ingreso": "08:00",
+                "salida": "17:00",
+                "break1": "10:00",
+                "break2": "15:10",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "jueves": {
+                "ingreso": "08:00",
+                "salida": "17:00",
+                "break1": "10:00",
+                "break2": "15:10",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "viernes": {
+                "ingreso": "08:00",
+                "salida": "17:00",
+                "break1": "10:00",
+                "break2": "15:10",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "sabado": {
+                "ingreso": "08:00",
+                "salida": "12:00",
+                "break1": "",
+                "break2": "",
+                "almuerzo": "",
+                "pausaActiva": ""
+            }
+        },
+        {
+            "nombre": "Ruth Esperanza Huertas",
+            "identificacion": "",
+            "canal": "Inbound",
+            "lunes": {
+                "ingreso": "07:30",
                 "salida": "17:00",
                 "break1": "09:20",
                 "break2": "14:40",
@@ -279,15 +279,15 @@ const malla = {
                 "pausaActiva": "15:40"
             },
             "martes": {
-                "ingreso": "08:00",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "09:20",
                 "break2": "14:40",
                 "almuerzo": "12:00",
                 "pausaActiva": "15:40"
             },
             "miercoles": {
-                "ingreso": "08:00",
+                "ingreso": "07:30",
                 "salida": "17:00",
                 "break1": "09:20",
                 "break2": "14:40",
@@ -295,7 +295,219 @@ const malla = {
                 "pausaActiva": "15:40"
             },
             "jueves": {
+                "ingreso": "07:30",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "viernes": {
                 "ingreso": "08:00",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "sabado": {
+                "ingreso": "No labora",
+                "salida": "",
+                "break1": "",
+                "break2": "",
+                "almuerzo": "",
+                "pausaActiva": ""
+            }
+        },
+        {
+            "nombre": "Frank Giovanny Vargas Calderon",
+            "identificacion": "",
+            "canal": "Canal virtual",
+            "lunes": {
+                "ingreso": "07:30",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "martes": {
+                "ingreso": "Festivo",
+                "salida": "",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "miercoles": {
+                "ingreso": "07:30",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "jueves": {
+                "ingreso": "07:30",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "viernes": {
+                "ingreso": "08:00",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "sabado": {
+                "ingreso": "No labora",
+                "salida": "",
+                "break1": "",
+                "break2": "",
+                "almuerzo": "",
+                "pausaActiva": ""
+            }
+        },
+        {
+            "nombre": "Daniela Alejandra Barrios Barajas",
+            "identificacion": "",
+            "canal": "Inbound",
+            "lunes": {
+                "ingreso": "07:30",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "martes": {
+                "ingreso": "Festivo",
+                "salida": "",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "miercoles": {
+                "ingreso": "07:30",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "jueves": {
+                "ingreso": "07:30",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "viernes": {
+                "ingreso": "08:00",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "sabado": {
+                "ingreso": "No labora",
+                "salida": "",
+                "break1": "",
+                "break2": "",
+                "almuerzo": "",
+                "pausaActiva": ""
+            }
+        },
+        {
+            "nombre": "Angie Mariana Rodriguez",
+            "identificacion": "",
+            "canal": "Canal virtual",
+            "lunes": {
+                "ingreso": "07:30",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "martes": {
+                "ingreso": "Festivo",
+                "salida": "",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "miercoles": {
+                "ingreso": "07:30",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "jueves": {
+                "ingreso": "07:30",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "viernes": {
+                "ingreso": "08:00",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "sabado": {
+                "ingreso": "No labora",
+                "salida": "",
+                "break1": "",
+                "break2": "",
+                "almuerzo": "",
+                "pausaActiva": ""
+            }
+        },
+        {
+            "nombre": "Wilmer Andrés Sarria Bonilla",
+            "identificacion": "",
+            "canal": "Inbound",
+            "lunes": {
+                "ingreso": "07:00",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "martes": {
+                "ingreso": "Festivo",
+                "salida": "",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "miercoles": {
+                "ingreso": "07:00",
+                "salida": "17:00",
+                "break1": "09:20",
+                "break2": "14:40",
+                "almuerzo": "12:00",
+                "pausaActiva": "15:40"
+            },
+            "jueves": {
+                "ingreso": "07:30",
                 "salida": "17:00",
                 "break1": "09:20",
                 "break2": "14:40",
@@ -326,42 +538,42 @@ const malla = {
             "lunes": {
                 "ingreso": "07:30",
                 "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "break1": "09:40",
+                "break2": "15:00",
+                "almuerzo": "12:30",
+                "pausaActiva": "15:45"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "ingreso": "Festivo",
+                "salida": "",
+                "break1": "09:40",
+                "break2": "15:00",
+                "almuerzo": "12:30",
+                "pausaActiva": "15:45"
             },
             "miercoles": {
                 "ingreso": "07:30",
                 "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "break1": "09:40",
+                "break2": "15:00",
+                "almuerzo": "12:30",
+                "pausaActiva": "15:45"
             },
             "jueves": {
                 "ingreso": "07:30",
                 "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "break1": "09:40",
+                "break2": "15:00",
+                "almuerzo": "12:30",
+                "pausaActiva": "15:45"
             },
             "viernes": {
                 "ingreso": "08:00",
                 "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "break1": "09:40",
+                "break2": "15:00",
+                "almuerzo": "12:30",
+                "pausaActiva": "15:45"
             },
             "sabado": {
                 "ingreso": "No labora",
@@ -379,148 +591,42 @@ const malla = {
             "lunes": {
                 "ingreso": "07:30",
                 "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "break1": "09:40",
+                "break2": "15:00",
+                "almuerzo": "12:30",
+                "pausaActiva": "15:45"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
-            },
-            "miercoles": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
-            },
-            "jueves": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
-            },
-            "viernes": {
-                "ingreso": "08:00",
-                "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
-            },
-            "sabado": {
-                "ingreso": "No labora",
+                "ingreso": "Festivo",
                 "salida": "",
-                "break1": "",
-                "break2": "",
-                "almuerzo": "",
-                "pausaActiva": ""
-            }
-        },
-        {
-            "nombre": "Eugenia Roxana Castro",
-            "identificacion": "",
-            "canal": "Inbound",
-            "lunes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
-            },
-            "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "break1": "09:40",
+                "break2": "15:00",
+                "almuerzo": "12:30",
+                "pausaActiva": "15:45"
             },
             "miercoles": {
                 "ingreso": "07:30",
                 "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "break1": "09:40",
+                "break2": "15:00",
+                "almuerzo": "12:30",
+                "pausaActiva": "15:45"
             },
             "jueves": {
                 "ingreso": "07:30",
                 "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "break1": "09:40",
+                "break2": "15:00",
+                "almuerzo": "12:30",
+                "pausaActiva": "15:45"
             },
             "viernes": {
                 "ingreso": "08:00",
                 "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
-            },
-            "sabado": {
-                "ingreso": "No labora",
-                "salida": "",
-                "break1": "",
-                "break2": "",
-                "almuerzo": "",
-                "pausaActiva": ""
-            }
-        },
-        {
-            "nombre": "Wendy Julieth Caliz Ardilla",
-            "identificacion": "",
-            "canal": "Canal virtual",
-            "lunes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
-            },
-            "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
-            },
-            "miercoles": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
-            },
-            "jueves": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
-            },
-            "viernes": {
-                "ingreso": "08:00",
-                "salida": "17:00",
-                "break1": "09:20",
-                "break2": "14:40",
-                "almuerzo": "12:00",
-                "pausaActiva": "15:40"
+                "break1": "09:40",
+                "break2": "15:00",
+                "almuerzo": "12:30",
+                "pausaActiva": "15:45"
             },
             "sabado": {
                 "ingreso": "No labora",
@@ -544,8 +650,8 @@ const malla = {
                 "pausaActiva": "15:45"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "09:40",
                 "break2": "15:00",
                 "almuerzo": "12:30",
@@ -597,114 +703,8 @@ const malla = {
                 "pausaActiva": "15:45"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:40",
-                "break2": "15:00",
-                "almuerzo": "12:30",
-                "pausaActiva": "15:45"
-            },
-            "miercoles": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:40",
-                "break2": "15:00",
-                "almuerzo": "12:30",
-                "pausaActiva": "15:45"
-            },
-            "jueves": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:40",
-                "break2": "15:00",
-                "almuerzo": "12:30",
-                "pausaActiva": "15:45"
-            },
-            "viernes": {
-                "ingreso": "08:00",
-                "salida": "17:00",
-                "break1": "09:40",
-                "break2": "15:00",
-                "almuerzo": "12:30",
-                "pausaActiva": "15:45"
-            },
-            "sabado": {
-                "ingreso": "No labora",
+                "ingreso": "Festivo",
                 "salida": "",
-                "break1": "",
-                "break2": "",
-                "almuerzo": "",
-                "pausaActiva": ""
-            }
-        },
-        {
-            "nombre": "Yurley Liceth Rodriguez Rozo",
-            "identificacion": "",
-            "canal": "Inbound",
-            "lunes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:40",
-                "break2": "15:00",
-                "almuerzo": "12:30",
-                "pausaActiva": "15:45"
-            },
-            "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:40",
-                "break2": "15:00",
-                "almuerzo": "12:30",
-                "pausaActiva": "15:45"
-            },
-            "miercoles": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:40",
-                "break2": "15:00",
-                "almuerzo": "12:30",
-                "pausaActiva": "15:45"
-            },
-            "jueves": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:40",
-                "break2": "15:00",
-                "almuerzo": "12:30",
-                "pausaActiva": "15:45"
-            },
-            "viernes": {
-                "ingreso": "08:00",
-                "salida": "17:00",
-                "break1": "09:40",
-                "break2": "15:00",
-                "almuerzo": "12:30",
-                "pausaActiva": "15:45"
-            },
-            "sabado": {
-                "ingreso": "No labora",
-                "salida": "",
-                "break1": "",
-                "break2": "",
-                "almuerzo": "",
-                "pausaActiva": ""
-            }
-        },
-        {
-            "nombre": "Alba Yaned  Silva Solorzano",
-            "identificacion": "",
-            "canal": "Inbound",
-            "lunes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
-                "break1": "09:40",
-                "break2": "15:00",
-                "almuerzo": "12:30",
-                "pausaActiva": "15:45"
-            },
-            "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
                 "break1": "09:40",
                 "break2": "15:00",
                 "almuerzo": "12:30",
@@ -756,8 +756,8 @@ const malla = {
                 "pausaActiva": "15:50"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "10:00",
                 "break2": "15:10",
                 "almuerzo": "13:00",
@@ -809,8 +809,8 @@ const malla = {
                 "pausaActiva": "15:50"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "10:00",
                 "break2": "15:10",
                 "almuerzo": "13:00",
@@ -862,8 +862,8 @@ const malla = {
                 "pausaActiva": "15:50"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "10:00",
                 "break2": "15:10",
                 "almuerzo": "13:00",
@@ -915,8 +915,8 @@ const malla = {
                 "pausaActiva": "15:50"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "10:00",
                 "break2": "15:10",
                 "almuerzo": "13:00",
@@ -968,8 +968,8 @@ const malla = {
                 "pausaActiva": "15:50"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "10:00",
                 "break2": "15:10",
                 "almuerzo": "13:00",
@@ -1021,8 +1021,8 @@ const malla = {
                 "pausaActiva": "16:00"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "09:00",
                 "break2": "10:30",
                 "almuerzo": "14:00",
@@ -1074,8 +1074,8 @@ const malla = {
                 "pausaActiva": "16:00"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "09:00",
                 "break2": "10:30",
                 "almuerzo": "12:00",
@@ -1119,7 +1119,7 @@ const malla = {
             "identificacion": "",
             "canal": "Backoffice",
             "lunes": {
-                "ingreso": "07:30",
+                "ingreso": "10:00",
                 "salida": "17:00",
                 "break1": "09:00",
                 "break2": "10:30",
@@ -1127,8 +1127,8 @@ const malla = {
                 "pausaActiva": "16:00"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "09:00",
                 "break2": "10:30",
                 "almuerzo": "13:00",
@@ -1180,8 +1180,8 @@ const malla = {
                 "pausaActiva": "16:00"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "09:00",
                 "break2": "10:30",
                 "almuerzo": "13:00",
@@ -1205,7 +1205,7 @@ const malla = {
             },
             "viernes": {
                 "ingreso": "08:00",
-                "salida": "17:00",
+                "salida": "14:00",
                 "break1": "09:00",
                 "break2": "10:30",
                 "almuerzo": "13:00",
@@ -1233,8 +1233,8 @@ const malla = {
                 "pausaActiva": "16:00"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "09:00",
                 "break2": "10:30",
                 "almuerzo": "14:00",
@@ -1279,15 +1279,15 @@ const malla = {
             "canal": "Backoffice",
             "lunes": {
                 "ingreso": "07:00",
-                "salida": "16:30",
+                "salida": "14:30",
                 "break1": "09:00",
                 "break2": "10:30",
                 "almuerzo": "13:00",
                 "pausaActiva": "16:00"
             },
             "martes": {
-                "ingreso": "07:00",
-                "salida": "16:30",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "09:00",
                 "break2": "10:30",
                 "almuerzo": "13:00",
@@ -1339,8 +1339,8 @@ const malla = {
                 "pausaActiva": "16:00"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "09:00",
                 "break2": "10:30",
                 "almuerzo": "13:00",
@@ -1392,8 +1392,8 @@ const malla = {
                 "pausaActiva": "16:00"
             },
             "martes": {
-                "ingreso": "07:30",
-                "salida": "17:00",
+                "ingreso": "Festivo",
+                "salida": "",
                 "break1": "09:00",
                 "break2": "10:30",
                 "almuerzo": "13:00",
